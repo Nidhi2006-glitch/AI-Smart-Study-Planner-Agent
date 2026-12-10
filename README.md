@@ -85,3 +85,9 @@ python -m streamlit run app.py
 - Study progress tracking.
 - Personalized recommendations.
 - Notifications for upcoming deadlines.
+
+## Project Maintenance
+
+This project is maintained as an AI Smart Study Planner Agent.
+It helps students organize subjects, prioritize tasks, and plan
+their daily study schedules.
